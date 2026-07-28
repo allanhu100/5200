@@ -30,13 +30,13 @@ Q025|Solvitur ambulando.
 Q026|Do not squander time, for that is the stuff life is made of.|Benjamin Franklin
 Q021|It is not that we have a short time to live, but that we waste much of it.|Seneca
 Q028|First say to yourself what you would be; and then do what you have to do.|Epictetus
-Q029|The important thing is not to stop questioning." — Albert Einstein
-Q030|No one is useless in this world who lightens the burden of another." — Charles Dickens
-Q031|Try to be a rainbow in someone's cloud." — Maya Angelou
-Q032|What we do for ourselves dies with us. What we do for others remains." — Albert Pike
-Q033|Courage is resistance to fear, mastery of fear, not absence of fear." — Mark Twain
-Q034|We suffer more often in imagination than in reality." — Seneca
-Q035|"What you do speaks so loudly that I cannot hear what you say." — Ralph Waldo Emerson
+Q029|The important thing is not to stop questioning.|Albert Einstein
+Q030|No one is useless in this world who lightens the burden of another.|Charles Dickens
+Q031|Try to be a rainbow in someone's cloud.|Maya Angelou
+Q032|What we do for ourselves dies with us. What we do for others remains.|Albert Pike
+Q033|Courage is resistance to fear, mastery of fear, not absence of fear.|Mark Twain
+Q034|We suffer more often in imagination than in reality.|Seneca
+Q035|What you do speaks so loudly that I cannot hear what you say.|Ralph Waldo Emerson
 Q036|
 Q037|
 Q038|
