@@ -1,8 +1,5 @@
 <div align="center">
 
-  #  5200 Key 🔑
-
-
 | ID | Value | Probability |
 |:--:|:-----:|:----------:|
 | [`ch`](ch) | **CHALLENGE** | 100% |
@@ -17,7 +14,6 @@
 | [**NULL**](vid/null.txt) | null | x |
 | [**NULL**](vid/null.txt) | null | x |
 | [`Q`](quotes.txt) | **QUOTE** | 50% |
-
 
 </div>
 
