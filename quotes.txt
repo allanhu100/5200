@@ -37,8 +37,8 @@ Q032|What we do for ourselves dies with us. What we do for others remains.|Alber
 Q033|Courage is resistance to fear, mastery of fear, not absence of fear.|Mark Twain
 Q034|We suffer more often in imagination than in reality.|Seneca
 Q035|What you do speaks so loudly that I cannot hear what you say.|Ralph Waldo Emerson
-Q036|
-Q037|
+Q036|The dying are the ones who have the most to teach us about life.|Atul Gawande
+Q037|You can’t ever reach perfection, but you can believe in an asymptote towards which you are ceaselessly striving.|Paul Kalanithi
 Q038|
 Q039|
 Q040|
