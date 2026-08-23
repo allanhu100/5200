@@ -10,17 +10,12 @@
 | [`F`](ex/facts.txt) | fact (extra) | 50% |
 | [`vid`](vid) | **VIDEO** | 75% ⚠️ |
 | [`5200`](vid/5200.txt) | 5200 (video) | 10% ⚠️ |
-| [`🛑 M`](vid/misc.txt) | miscellaneous (video) | x |
+| [`MV`](vid/misc.txt) | miscellaneous (video) | x |
 | [**NULL**](vid/null.txt) | null | x |
 | [**NULL**](vid/null.txt) | null | x |
 | [`Q`](quotes.txt) | **QUOTE** | 50% |
 
 </div>
-
-
-
-> [!CAUTION]
-> Miscellaneous videos also uses ID `M`
 
 > [!WARNING]
 > Probability for videos section has not yet been established
