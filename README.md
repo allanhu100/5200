@@ -2,13 +2,13 @@
 
 | ID | Value | Probability |
 |:--:|:-----:|:----------:|
-| [`ch`](ch) | **CHALLENGE** | 100% |
+| [`CH`](ch) | **CHALLENGE** | 100% |
 | [`E`](ch/easy.txt) | easy (challenge) | 60% |
 | [`M`](ch/medium.txt) | medium (challenge) | 30% |
 | [`H`](ch/hard.txt) | hard (challenge) | 10% |
-| [`ex`](ex) | **EXTRA** | 50% |
+| [`EX`](ex) | **EXTRA** | 50% |
 | [`F`](ex/facts.txt) | fact (extra) | 50% |
-| [`vid`](vid) | **VIDEO** | 75% ⚠️ |
+| [`VID`](vid) | **VIDEO** | 75% ⚠️ |
 | [`5200`](vid/5200.txt) | 5200 (video) | 10% ⚠️ |
 | [`MV`](vid/misc.txt) | miscellaneous (video) | x |
 | [**NULL**](vid/null.txt) | null | x |
