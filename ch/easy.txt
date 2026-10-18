@@ -199,3 +199,5 @@ E198|Watch a video about a culture different from your own.
 E199|Learn one interesting fact about electricity.
 E200|Reflect on one thing you accomplished this week and write it down.
 E201|Ask one question every day this week.
+E202|Research one random complex disease.
+E203|Research one Nobel Prize Laureate’s work.

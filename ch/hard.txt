@@ -11,9 +11,9 @@ H010|Cook three completely new recipes this week.
 H011|Wake up at sunrise every day for one week.
 H012|Volunteer for at least four hours.
 H013|Organize and deep-clean your entire room.
-H014|Write a 2,000-word essay on a topic that interests you.
+H014|Write a 1,500-word essay on a topic that interests you.
 H015|Attend a live performance you've never experienced before.
-H016|Visit three local landmarks in one day.
+H016|Visit three local landmarks this week.
 H017|Spend four hours learning a new practical skill.
 H018|Complete a 15-mile (24 km) bike ride.
 H019|Have a one-hour conversation with someone at least 25 years older or younger than you.
@@ -37,7 +37,7 @@ H036|Write and mail three handwritten letters.
 H037|Complete a full practice session for a skill you've wanted to improve.
 H038|Spend an afternoon helping a friend or family member with a project.
 H039|Watch three documentaries on the same topic and compare them.
-H040|Research your family tree as far back as you can in one week.
+H040|Research a country's history as far back as you can in one week.
 H041|Take a full-day photography challenge and keep only your ten best photos.
 H042|Plan and cook a complete dinner for other people.
 H043|Finish a 20,000-step day.
@@ -47,5 +47,5 @@ H046|Visit three independent local businesses you've never entered before.
 H047|Complete a full-day personal retreat without entertainment media.
 H048|Write a personal manifesto describing your values and principles.
 H049|Create something you're proud enough to publicly share.
-H050|Reflect on the past year and write a 3,000-word review of what you've learned.
+H050|Reflect on the past year and write a 2,500-word review of what you've learned.
 H051|Write at least 1,000 words synthesizing two topics together to answer the question "what is humanity?"
